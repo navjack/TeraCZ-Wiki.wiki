@@ -3,12 +3,12 @@
 # Lancer
 ## Dreadnaught
 
-| +12 Masterwork Dreadnaught Lance        | ![](https://raw.githubusercontent.com/navjack/TeraCZ-Wiki/main/images/items/gear/weapon/lancer/lance10_A_Tex.png) |
+| Ramming Speed                           | ![](https://raw.githubusercontent.com/navjack/TeraCZ-Wiki/main/images/items/gear/weapon/lancer/lance10_A_Tex.png) |
 | --------------------------------------- | ------------------------------ |
 | Level:                                  | 65                             |
 | Class                                   | Lancer                         |
-| Attack Modifier:                        | 7,611 (+2,968)                 |
-| Impact Modifier:                        | 46,187 (+40,182)               |
+| Attack Modifier:                        | 7,611                          |
+| Impact Modifier:                        | 46,187                         |
 | Increases MP regen by 47                |                                |
 | Absorbs up to 70,034 with Stand Fast    |                                |
 | Do 6% more damage when you attack       |                                |
