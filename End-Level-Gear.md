@@ -3,7 +3,7 @@
 # Lancer
 ## Dreadnaught
 
-| +12 Masterwork Dreadnaught Lance        | ![](https://raw.githubusercontent.com/navjack/TeraCZ-Wiki/main/images/items/gear/lancer/lance-starfall.png) |
+| +12 Masterwork Dreadnaught Lance        | ![](https://raw.githubusercontent.com/navjack/TeraCZ-Wiki/main/images/items/gear/weapon/lancer/lance10_A_Tex.png) |
 | --------------------------------------- | ------------------------------ |
 | Level:                                  | 65                             |
 | Class                                   | Lancer                         |
