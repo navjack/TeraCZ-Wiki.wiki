@@ -10,7 +10,7 @@
 
 # Levels 40-50
 
-* [Necromancer Tomb](Necromancer Tomb)
+* [Necromancer Tomb](Necromancer-Tomb)
 * [Golden Labyrinth](Golden-Labyrinth)
 * [Akasha's Hideout](Akasha-Hideout)
 
@@ -27,7 +27,7 @@
 * [Manaya's Core](Manaya%27s-Core)
 * [Balder's Temple](Balder-Temple)
 
-#Levels 61-65
+# Levels 61-65
 
 * [Sabex Armory](Sabex-Armory)
 * [Macellarious Catacombs](Macellarious-Catacombs)
