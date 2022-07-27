@@ -17,3 +17,4 @@
 # Levels 60-65
 
 * [Manaya's Core](Manaya%27s-Core)
+* [Bathysmal Rise](Bathysmal-Rise)
