@@ -7,3 +7,4 @@ Welcome to the TeraCZ community wiki!
 * [Enchanting](Enchanting)
 * [Gathering](Gathering)
 * [End Level Gear](End-Level-Gear)
+* [Achievements](Achievements)
