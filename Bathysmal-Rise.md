@@ -1,3 +1,5 @@
+This is a level 65 dungeon with a minimum item level of 196
+
 # First Boss: Mephisis
 
 ## Poison Puddle: 
