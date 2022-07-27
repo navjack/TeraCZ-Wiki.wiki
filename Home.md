@@ -8,4 +8,6 @@ Welcome to the TeraCZ community wiki!
 * [Enchanting](Enchanting)
 * [Gathering](Gathering)
 * [End Level Gear](End-Level-Gear)
+    * [Generation](Gen-VM4-PvE)
+    * [Lucid](Lucid-VM5-PvE)
 * [Achievements](Achievements)
