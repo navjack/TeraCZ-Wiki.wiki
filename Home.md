@@ -11,3 +11,4 @@ Welcome to the TeraCZ community wiki!
     * [Generation](Gen-VM4-PvE)
     * [Lucid](Lucid-VM5-PvE)
 * [Achievements](Achievements)
+* [Costumes](Costumes)
