@@ -1,5 +1,7 @@
 # Costume packs in TeraCZ
 
+**These are costumes that the client has GPK files for**
+
 * PC Event 01 - 2012 Swimsuits (Board Shorts/Carnivale/Torpedo/etc)
 * PC Event 01A - 2012 Elin Ruffled Swimsuit
 * PC Event 02 - Elin Princess Rida Maid
