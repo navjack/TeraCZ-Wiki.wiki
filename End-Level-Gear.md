@@ -1,3 +1,7 @@
+# THINGS OF NOTE
+Only one Unique Item can be equipped at the same time. Let's say you use 33 Shell Medallion to buy an Edgetok Ring and then you farm more medallions and then buy another one... You'll be shit outta luck and stuck with a bound useless 2nd ring. Yes, it might have better / different rolls on it, but you can't use both at the same time.
+
+
 this can be used as a template for other gear
 
 # Lancer
