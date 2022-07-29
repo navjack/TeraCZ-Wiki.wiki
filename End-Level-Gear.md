@@ -1,4 +1,4 @@
-
+this can be used as a template for other gear
 
 # Lancer
 ## Dreadnaught
