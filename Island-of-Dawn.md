@@ -1,24 +1,24 @@
 # Mob Details
 
-|Name               |Level  |Exp    |
-| ----------------- | ----- | ----- |
-|Hogling            |3      |21     |
-|Devoted Ebon Imp   |8      |27     |
-|Acharak's Soldier  |8      |33     |
-|Ghilliedhu         |1      |99     |
-|Noruk              |2      |154    |
-|Vekas              |4      |234    |
-|Acharak            |8      |265    |
-|Dark Raider        |8      |320    |
-|Sporewalker        |6      |439    |
-|Horned Ghilliedhu  |6      |439    |
-|Orcan Guardian     |7      |489    |
-|Prowling Cromos    |8      |546    |
-|Disc Reaper        |8      |546    |
-|Kugai              |10     |563    |
-|Runekeeper         |9      |608    |
-|Scion Scout        |10     |679    |
-|Destroyer          |9      |852    |
+|Name               |Level  |
+| ----------------- | ----- |
+|Hogling            |3      |
+|Devoted Ebon Imp   |8      |
+|Acharak's Soldier  |8      |
+|Ghilliedhu         |1      |
+|Noruk              |2      |
+|Vekas              |4      |
+|Acharak            |8      |
+|Dark Raider        |8      |
+|Sporewalker        |6      |
+|Horned Ghilliedhu  |6      |
+|Orcan Guardian     |7      |
+|Prowling Cromos    |8      |
+|Disc Reaper        |8      |
+|Kugai              |10     |
+|Runekeeper         |9      |
+|Scion Scout        |10     |
+|Destroyer          |9      |
 
 
 # Quests
