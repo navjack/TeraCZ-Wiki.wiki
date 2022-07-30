@@ -1,6 +1,7 @@
 # Mob Details
 
 |Name               |Level  |Exp    |
+| ----------------- | ----- | ----- |
 |Hogling            |3      |21     |
 |Devoted Ebon Imp   |8      |27     |
 |Acharak's Soldier  |8      |33     |
