@@ -4,6 +4,7 @@
 
 | Name                 | Level | Exp  |
 | -------------------- | ----- | ---- |
+| Stonebeak Scavenger  | 14    | 195  |
 | Stonebeak Scavenger  | 14    | 261  |
 | Fallen Defender      | 16    | 320  |
 | Stonebeak Soldier    | 14    | 432  |
