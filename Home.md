@@ -10,6 +10,7 @@ Welcome to the TeraCZ community wiki!
   * [Bathysmal Rise](Bathysmal-Rise)
 * [Enchanting](Enchanting)
 * [Gathering](Gathering)
+* [The Road to 65](The-Road-to-65)
 * [I'm 65, what do?](Level-65-Guide)
   * [End Level Gear](End-Level-Gear)
     * [Generation](Gen-VM4-PvE)
