@@ -82,6 +82,16 @@ These small guides will provide you with the minimal amount you need to know to 
 
 [Slayer](Slayer)
 
+# Sorcerer
+
+## Must Know Skills
+
+## Crystals to Focus On
+
+## More Information
+
+[Sorcerer](Sorcerer)
+
 # Warrior
 
 ## Must Know Skills
