@@ -8,11 +8,19 @@ These small guides will provide you with the minimal amount you need to know to 
 
 ## Crystals to Focus On
 
+## More Information
+
+[Archer](Archer)
+
 # Berserker
 
 ## Must Know Skills
 
 ## Crystals to Focus On
+
+## More Information
+
+[Berserker](Berserker)
 
 # Gunner
 
@@ -20,11 +28,19 @@ These small guides will provide you with the minimal amount you need to know to 
 
 ## Crystals to Focus On
 
+## More Information
+
+[Gunner](Gunner)
+
 # Lancer
 
 ## Must Know Skills
 
 ## Crystals to Focus On
+
+## More Information
+
+[Lancer](Lancer)
 
 # Mystic
 
@@ -32,11 +48,19 @@ These small guides will provide you with the minimal amount you need to know to 
 
 ## Crystals to Focus On
 
+## More Information
+
+[Mystic](Mystic)
+
 # Priest
 
 ## Must Know Skills
 
 ## Crystals to Focus On
+
+## More Information
+
+[Priest](Priest)
 
 # Reaper
 
@@ -44,11 +68,19 @@ These small guides will provide you with the minimal amount you need to know to 
 
 ## Crystals to Focus On
 
+## More Information
+
+[Reaper](Reaper)
+
 # Slayer
 
 ## Must Know Skills
 
 ## Crystals to Focus On
+
+## More Information
+
+[Slayer](Slayer)
 
 # Warrior
 
@@ -56,3 +88,6 @@ These small guides will provide you with the minimal amount you need to know to 
 
 ## Crystals to Focus On
 
+## More Information
+
+[Warrior](Warrior)
